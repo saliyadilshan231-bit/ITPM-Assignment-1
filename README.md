@@ -45,7 +45,7 @@ The system uses **50 automated negative test cases** to identify incorrect or un
 ### 1️⃣ Clone or Download the Project
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/saliyadilshan231-bit/ITPM-Assignment-1.git
 cd test_automation
 ```
 
